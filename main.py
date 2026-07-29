@@ -144,7 +144,7 @@ mario.score = 0
 
 luigi = Actor("luigi_right")
 random_location(luigi)
-luigi.speed = 50
+luigi.speed = 9
 luigi.score = 0
 
 enemy = Actor("enemy_right")
