@@ -139,7 +139,7 @@ status = "home"
 timer = 100
 mario = Actor("mario_right")
 random_location(mario)
-mario.speed = 5
+mario.speed = 9
 mario.score = 0
 
 luigi = Actor("luigi_right")
