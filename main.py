@@ -136,7 +136,7 @@ HEIGHT=720
 
 mod = sys.modules["__main__"]
 status = "home"
-timer = 120
+timer = 100
 mario = Actor("mario_right")
 random_location(mario)
 mario.speed = 5
